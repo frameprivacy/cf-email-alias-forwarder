@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Email aliases on your own domain with Cloudflare Email Routing, Workers KV and Amazon SES: rewrites headers safely and forwards to the real inbox.",
   "license": "MIT",
-  "author": "Frame <frameprivacy@proton.me>",
+  "author": "Frame Labs Inc. <frameprivacy@proton.me>",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/frameprivacy/cf-email-alias-forwarder.git"
